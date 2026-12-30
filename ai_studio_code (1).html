@@ -1,0 +1,1217 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BRILHO CAR | Lava Jato e Estética Automotiva — Guarantã do Norte - MT</title>
+  <meta name="description" content="Brilho Car Lava Jato e Estética Automotiva por Claudean Mathias em Guarantã do Norte - MT. Lavagem completa, polimento espelhado, higienização e restauração de farol." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@600;700;800;900&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+
+  <style>
+    :root {
+      --bg: #050a14;
+      --bg-2: #0a1426;
+      --surface: #0f1c33;
+      --blue: #008cff;
+      --blue-2: #38bdf8;
+      --blue-deep: #0044b3;
+      --white: #ffffff;
+      --chrome: #e2e8f0;
+      --muted: #9fb0c7;
+      --line: rgba(255, 255, 255, 0.12);
+      --line-blue: rgba(56, 189, 248, 0.38);
+      --wa: #25d366;
+    }
+
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    html { scroll-behavior: smooth; background: var(--bg); color: var(--white); font-family: 'Plus Jakarta Sans', sans-serif; }
+    body { overflow-x: hidden; -webkit-font-smoothing: antialiased; background: var(--bg); }
+    img { display: block; max-width: 100%; }
+    a { color: inherit; text-decoration: none; }
+
+    .container { width: 100%; max-width: 1240px; margin: 0 auto; padding: 0 20px; }
+    .font-orb { font-family: 'Orbitron', sans-serif; }
+
+    .grad-text {
+      background: linear-gradient(125deg, #ffffff 15%, #93c5fd 52%, #0095ff 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    .btn {
+      display: inline-flex; align-items: center; justify-content: center; gap: 10px;
+      padding: 14px 26px; border-radius: 12px; font-weight: 700; font-size: 0.92rem;
+      cursor: pointer; border: none; transition: transform 0.25s ease, box-shadow 0.25s ease;
+    }
+    .btn-blue {
+      background: linear-gradient(135deg, #0ea5e9 0%, #005eff 100%);
+      color: #fff; box-shadow: 0 10px 28px rgba(0, 140, 255, 0.4);
+    }
+    .btn-blue:hover { transform: translateY(-2px); box-shadow: 0 16px 36px rgba(0, 140, 255, 0.6); }
+
+    .btn-glass {
+      background: rgba(255, 255, 255, 0.08); color: #fff;
+      border: 1px solid rgba(255, 255, 255, 0.22);
+    }
+    .btn-glass:hover { background: rgba(0, 140, 255, 0.2); border-color: var(--blue-2); }
+
+    .btn-wa {
+      background: linear-gradient(135deg, #25d366 0%, #128c7e 100%);
+      color: #fff; box-shadow: 0 10px 28px rgba(37, 211, 102, 0.35);
+    }
+    .btn-ig {
+      background: linear-gradient(135deg, #f58529 0%, #dd2a7b 52%, #515bd4 100%);
+      color: #fff; box-shadow: 0 10px 28px rgba(221, 42, 123, 0.35);
+    }
+
+    .sec { padding: 88px 0; position: relative; }
+    .sec-dark { background: linear-gradient(180deg, #081224 0%, #050a14 100%); }
+    .eyebrow {
+      display: inline-flex; align-items: center; gap: 10px;
+      font-size: 0.75rem; font-weight: 800; letter-spacing: 2px; text-transform: uppercase;
+      color: var(--blue-2); margin-bottom: 12px;
+    }
+    .eyebrow::before { content: ''; width: 26px; height: 2px; background: var(--blue-2); }
+    .sec-title {
+      font-family: 'Orbitron', sans-serif;
+      font-size: clamp(1.7rem, 3.6vw, 2.7rem);
+      font-weight: 800; line-height: 1.15; text-transform: uppercase; margin-bottom: 14px;
+    }
+    .sec-sub { color: var(--muted); font-size: 1rem; max-width: 650px; line-height: 1.65; }
+
+    /* Header */
+    .header {
+      position: fixed; top: 0; left: 0; width: 100%; z-index: 1000;
+      padding: 14px 0; background: rgba(5, 10, 20, 0.88);
+      backdrop-filter: blur(14px); border-bottom: 1px solid var(--line);
+    }
+    .nav-bar { display: flex; align-items: center; justify-content: space-between; gap: 16px; }
+    .logo { display: flex; align-items: center; gap: 12px; }
+    .logo-avatar {
+      width: 44px; height: 44px; border-radius: 11px; overflow: hidden;
+      border: 1.5px solid var(--blue-2); background: #071630;
+      display: grid; place-items: center; flex-shrink: 0;
+    }
+    .logo-avatar img { width: 100%; height: 100%; object-fit: cover; }
+    .logo-txt strong { display: block; font-family: 'Orbitron', sans-serif; font-size: 1.05rem; letter-spacing: 1px; }
+    .logo-txt span { display: block; font-size: 0.65rem; letter-spacing: 1.6px; text-transform: uppercase; color: var(--blue-2); font-weight: 700; }
+
+    .nav-links { display: flex; align-items: center; gap: 22px; list-style: none; }
+    .nav-links a { font-size: 0.85rem; font-weight: 600; color: var(--chrome); }
+    .nav-links a:hover { color: var(--blue-2); }
+
+    .nav-cta { display: flex; align-items: center; gap: 10px; }
+    .nav-icon {
+      width: 40px; height: 40px; border-radius: 10px; display: grid; place-items: center;
+      border: 1px solid var(--line); background: rgba(255, 255, 255, 0.06);
+    }
+    .burger {
+      display: none; width: 42px; height: 42px; border-radius: 10px;
+      border: 1px solid var(--line); background: rgba(255,255,255,0.08); color: #fff; font-size: 1.15rem; cursor: pointer;
+    }
+
+    .drawer {
+      display: none; position: fixed; inset: 0; z-index: 1200;
+      background: rgba(5, 10, 20, 0.98);
+      flex-direction: column; justify-content: center; align-items: center; gap: 20px; padding: 24px;
+    }
+    .drawer.open { display: flex; }
+    .drawer a.d-link { font-family: 'Orbitron', sans-serif; font-size: 1.2rem; }
+    .drawer-x {
+      position: absolute; top: 18px; right: 18px; width: 44px; height: 44px;
+      border-radius: 10px; border: 1px solid var(--line); background: var(--surface); color: #fff; font-size: 1.2rem; cursor: pointer;
+    }
+
+    /* HERO */
+    .hero {
+      position: relative; min-height: 96vh; display: flex; align-items: center;
+      padding: 118px 0 76px; overflow: hidden;
+      background: radial-gradient(circle at 75% 30%, #0d2b5c, #050a14 70%);
+    }
+    .hero-bg { position: absolute; inset: 0; z-index: 0; }
+    .hero-bg img {
+      width: 100%; height: 100%; object-fit: cover; object-position: center 55%;
+      filter: contrast(1.06) brightness(0.88);
+    }
+    .hero-overlay {
+      position: absolute; inset: 0; z-index: 1;
+      background:
+        linear-gradient(90deg, rgba(5, 10, 20, 0.9) 0%, rgba(5, 10, 20, 0.65) 50%, rgba(5, 10, 20, 0.25) 100%),
+        linear-gradient(180deg, rgba(5, 10, 20, 0.45) 0%, transparent 35%, rgba(5, 10, 20, 0.98) 100%);
+    }
+    .hero-grid {
+      position: relative; z-index: 2;
+      display: grid; grid-template-columns: 1.05fr 0.95fr; gap: 40px; align-items: center;
+    }
+    .live-pill {
+      display: inline-flex; align-items: center; gap: 10px;
+      padding: 7px 16px; border-radius: 50px;
+      background: rgba(10, 20, 38, 0.85); border: 1px solid var(--line-blue);
+      font-size: 0.78rem; font-weight: 700; margin-bottom: 20px;
+    }
+    .live-dot { width: 8px; height: 8px; border-radius: 50%; background: #10b981; box-shadow: 0 0 10px #10b981; }
+    .live-dot.off { background: #ef4444; box-shadow: 0 0 10px #ef4444; }
+
+    .hero-h1 {
+      font-family: 'Orbitron', sans-serif;
+      font-size: clamp(2rem, 4.3vw, 3.5rem);
+      font-weight: 900; line-height: 1.1; text-transform: uppercase; margin-bottom: 18px;
+    }
+    .hero-sub { font-size: 1.1rem; color: var(--chrome); max-width: 540px; line-height: 1.65; margin-bottom: 28px; }
+    .hero-btns { display: flex; flex-wrap: wrap; gap: 12px; }
+
+    .hero-banner-frame {
+      background: linear-gradient(145deg, rgba(56, 189, 248, 0.35), rgba(10, 20, 38, 0.95));
+      border: 1.5px solid var(--line-blue);
+      border-radius: 20px; padding: 12px;
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.65), 0 0 45px rgba(0, 140, 255, 0.25);
+    }
+    .hero-banner-inner {
+      border-radius: 14px; overflow: hidden; background: #07142b; position: relative;
+    }
+    .hero-banner-inner img { width: 100%; height: auto; min-height: 240px; max-height: 360px; object-fit: cover; }
+
+    .studio-emblem-fallback {
+      display: flex; flex-direction: column; align-items: center; justify-content: center;
+      text-align: center; padding: 42px 24px; min-height: 270px;
+      background: radial-gradient(circle at 50% 25%, rgba(0, 149, 255, 0.38), rgba(6, 14, 30, 0.96) 72%);
+      border-radius: 14px; gap: 12px;
+    }
+    .studio-emblem-fallback .emblem-ring {
+      width: 78px; height: 78px; border-radius: 50%;
+      background: linear-gradient(135deg, #0ea5e9, #0047b3);
+      border: 2px solid #7dd3fc; display: grid; place-items: center;
+      font-size: 2rem; color: #fff; box-shadow: 0 0 30px rgba(0, 149, 255, 0.55);
+    }
+
+    .marquee-wrap {
+      border-top: 1px solid var(--line); border-bottom: 1px solid var(--line);
+      background: #071020; padding: 14px 0; overflow: hidden; white-space: nowrap;
+    }
+    .marquee-track { display: inline-flex; gap: 34px; align-items: center; animation: marquee 28s linear infinite; }
+    .marquee-track span {
+      font-family: 'Orbitron', sans-serif; font-size: 0.78rem; font-weight: 700;
+      letter-spacing: 1.8px; color: var(--chrome); text-transform: uppercase;
+      display: inline-flex; align-items: center; gap: 14px;
+    }
+    .marquee-track i { color: var(--blue-2); font-size: 0.6rem; }
+    @keyframes marquee { from { transform: translateX(0); } to { transform: translateX(-50%); } }
+
+    .about-grid { display: grid; grid-template-columns: 1.05fr 0.95fr; gap: 46px; align-items: center; }
+    .bento-4 { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin-top: 26px; }
+    .bento-item { background: var(--surface); border: 1px solid var(--line); border-radius: 16px; padding: 18px; }
+    .bento-item i {
+      width: 38px; height: 38px; border-radius: 10px; display: grid; place-items: center;
+      background: rgba(0, 140, 255, 0.16); color: var(--blue-2); margin-bottom: 10px;
+    }
+    .bento-item h4 { font-size: 0.94rem; margin-bottom: 4px; }
+    .bento-item p { font-size: 0.82rem; color: var(--muted); }
+
+    .cardapio-showcase {
+      background: linear-gradient(145deg, rgba(0, 140, 255, 0.25), rgba(10, 20, 38, 0.95));
+      border: 1.5px solid var(--line-blue); border-radius: 22px; padding: 14px;
+    }
+    .cardapio-showcase img { width: 100%; max-height: 600px; object-fit: contain; border-radius: 14px; }
+    .cardapio-board {
+      padding: 28px 24px; border-radius: 14px;
+      background: radial-gradient(circle at 80% 10%, rgba(0, 149, 255, 0.28), #081224 70%);
+    }
+    .cardapio-list { list-style: none; display: grid; gap: 10px; margin: 18px 0; }
+    .cardapio-list li {
+      display: flex; align-items: center; gap: 12px; padding: 11px 14px; border-radius: 50px;
+      border: 1px solid var(--line-blue); background: rgba(5, 10, 20, 0.72); font-weight: 700; font-size: 0.92rem;
+    }
+    .cardapio-list li i { color: var(--blue-2); }
+
+    .services-grid { display: grid; grid-template-columns: repeat(12, 1fr); gap: 20px; margin-top: 40px; }
+    .srv-card {
+      grid-column: span 4; border-radius: 18px; overflow: hidden;
+      background: var(--surface); border: 1px solid var(--line);
+      display: flex; flex-direction: column;
+    }
+    .srv-card.featured {
+      grid-column: span 6; border: 1.5px solid rgba(56, 189, 248, 0.6);
+      box-shadow: 0 0 34px rgba(0, 140, 255, 0.16);
+    }
+    .srv-media { position: relative; height: 215px; overflow: hidden; background: #0c1b36; }
+    .srv-card.featured .srv-media { height: 240px; }
+    .srv-media img { width: 100%; height: 100%; object-fit: cover; }
+    .srv-media::after {
+      content: ''; position: absolute; inset: 0;
+      background: linear-gradient(180deg, rgba(5,10,20,0.08) 0%, rgba(15,28,51,0.92) 100%);
+    }
+    .srv-num {
+      position: absolute; top: 14px; left: 14px; z-index: 2;
+      font-family: 'Orbitron', sans-serif; font-size: 0.76rem; font-weight: 800;
+      padding: 5px 10px; border-radius: 8px; background: rgba(5, 10, 20, 0.8); border: 1px solid var(--line);
+    }
+    .srv-ribbon {
+      position: absolute; top: 14px; right: 14px; z-index: 2;
+      padding: 6px 12px; border-radius: 50px;
+      background: linear-gradient(135deg, #0ea5e9, #005eff);
+      font-size: 0.68rem; font-weight: 800; text-transform: uppercase;
+    }
+    .srv-body { padding: 20px 22px 24px; flex: 1; display: flex; flex-direction: column; }
+    .srv-body h3 { font-family: 'Orbitron', sans-serif; font-size: 1.1rem; margin-bottom: 8px; }
+    .srv-body p { font-size: 0.88rem; color: var(--muted); flex: 1; margin-bottom: 16px; }
+    .srv-link { display: inline-flex; align-items: center; gap: 8px; font-weight: 700; font-size: 0.88rem; color: var(--blue-2); }
+
+    .ba-toolbar { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 12px; margin: 32px 0 22px; }
+    .pill-tabs { display: flex; flex-wrap: wrap; gap: 8px; }
+    .tab {
+      padding: 9px 16px; border-radius: 50px; background: rgba(255,255,255,0.06);
+      border: 1px solid var(--line); color: var(--chrome); font-size: 0.82rem; font-weight: 600; cursor: pointer;
+    }
+    .tab.active { background: var(--blue); border-color: var(--blue-2); color: #fff; }
+
+    .ba-grid { display: grid; grid-template-columns: 1.2fr 0.8fr; gap: 22px; }
+    .ba-shell {
+      background: var(--surface); border: 1px solid var(--line-blue); border-radius: 20px; padding: 18px;
+      display: flex; flex-direction: column;
+    }
+    .ba-stage {
+      position: relative; width: 100%; aspect-ratio: 16 / 10; min-height: 270px;
+      border-radius: 14px; overflow: hidden; cursor: ew-resize; user-select: none; touch-action: none; background: #07142b;
+    }
+    .ba-layer { position: absolute; inset: 0; overflow: hidden; }
+    .ba-after img { position: absolute; left: 0; bottom: 0; width: 100%; height: 200%; object-fit: cover; object-position: center bottom; pointer-events: none; }
+    .ba-before { width: 50%; z-index: 2; border-right: 3px solid var(--blue-2); }
+    .ba-before img { position: absolute; left: 0; top: 0; width: 100%; height: 200%; object-fit: cover; object-position: center top; pointer-events: none; max-width: none; }
+    .ba-tag {
+      position: absolute; top: 14px; z-index: 4; padding: 6px 13px; border-radius: 50px;
+      font-size: 0.72rem; font-weight: 800; text-transform: uppercase; background: rgba(5, 10, 20, 0.88); border: 1px solid var(--line);
+    }
+    .ba-tag.l { left: 14px; color: #fbbf24; }
+    .ba-tag.r { right: 14px; color: var(--blue-2); }
+    .ba-knob {
+      position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); z-index: 5;
+      width: 44px; height: 44px; border-radius: 50%;
+      background: linear-gradient(135deg, #38bdf8, #005eff); border: 3px solid #fff;
+      display: grid; place-items: center; color: #fff; pointer-events: none;
+    }
+    .ba-original { display: none; border-radius: 14px; overflow: hidden; }
+    .ba-original img { width: 100%; max-height: 480px; object-fit: contain; }
+
+    .corolla-box { border-radius: 14px; overflow: hidden; background: #07142b; flex: 1; display: flex; align-items: center; justify-content: center; }
+    .corolla-box img { width: 100%; max-height: 420px; object-fit: cover; }
+
+    .ba-empty-studio {
+      display: none; flex-direction: column; align-items: center; justify-content: center;
+      text-align: center; padding: 40px 20px; border-radius: 14px; flex: 1;
+      background: radial-gradient(circle at 50% 0%, rgba(0, 140, 255, 0.2), #081428 75%);
+      border: 1px solid var(--line-blue); gap: 12px;
+    }
+    .ba-footer {
+      display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center;
+      gap: 12px; margin-top: 14px; padding-top: 14px; border-top: 1px solid var(--line);
+    }
+
+    .split-2 { display: grid; grid-template-columns: 0.92fr 1.08fr; gap: 26px; margin-top: 36px; }
+    .glass-panel { background: var(--surface); border: 1px solid var(--line); border-radius: 20px; padding: 26px; }
+    .status-chip {
+      display: inline-flex; align-items: center; gap: 10px; padding: 8px 16px;
+      border-radius: 50px; font-size: 0.8rem; font-weight: 800; margin-bottom: 18px;
+    }
+    .status-chip.open { background: rgba(16, 185, 129, 0.16); border: 1px solid rgba(16, 185, 129, 0.5); color: #34d399; }
+    .status-chip.closed { background: rgba(239, 68, 68, 0.16); border: 1px solid rgba(239, 68, 68, 0.5); color: #f87171; }
+    .hours-table { list-style: none; }
+    .hours-table li {
+      display: flex; justify-content: space-between; align-items: center;
+      padding: 12px 10px; border-bottom: 1px solid var(--line); font-size: 0.92rem; color: var(--chrome);
+    }
+    .hours-table li.today { background: rgba(0, 140, 255, 0.16); border-radius: 8px; color: #fff; font-weight: 700; }
+    .hours-table li.off span:last-child { color: #f87171; font-weight: 700; }
+
+    .addr-switch { display: grid; gap: 10px; margin: 14px 0; }
+    .addr-opt {
+      width: 100%; text-align: left; padding: 13px 16px; border-radius: 12px; cursor: pointer;
+      background: rgba(5, 10, 20, 0.7); border: 1px solid var(--line); color: #fff;
+    }
+    .addr-opt.active { border-color: var(--blue-2); background: rgba(0, 140, 255, 0.16); }
+    .addr-opt small { display: block; font-size: 0.68rem; text-transform: uppercase; letter-spacing: 1px; color: var(--blue-2); font-weight: 800; margin-bottom: 3px; }
+    .confirm-box {
+      padding: 11px 14px; border-radius: 10px; margin-bottom: 14px;
+      background: rgba(251, 191, 36, 0.1); border: 1px solid rgba(251, 191, 36, 0.35);
+      color: #fde68a; font-size: 0.8rem;
+    }
+    .map-box { width: 100%; height: 245px; border: 0; border-radius: 14px; }
+
+    .contact-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 26px; margin-top: 36px; }
+    .field { margin-bottom: 14px; }
+    .field label { display: block; font-size: 0.8rem; font-weight: 600; color: var(--chrome); margin-bottom: 6px; }
+    .input {
+      width: 100%; padding: 12px 14px; border-radius: 10px;
+      background: rgba(5, 10, 20, 0.85); border: 1px solid var(--line); color: #fff; font-family: inherit;
+    }
+    .ig-card { display: flex; flex-direction: column; justify-content: space-between; }
+    .ig-user { display: flex; align-items: center; gap: 14px; margin-bottom: 18px; }
+    .ig-ring {
+      width: 68px; height: 68px; border-radius: 50%; padding: 3px; flex-shrink: 0;
+      background: linear-gradient(135deg, #f58529, #dd2a7b, #515bd4);
+    }
+    .ig-ring img { width: 100%; height: 100%; border-radius: 50%; object-fit: cover; background: #07142b; }
+    .ig-banner-preview {
+      border-radius: 14px; overflow: hidden; border: 1px solid var(--line-blue); margin-bottom: 18px; background: #07142b;
+    }
+    .ig-banner-preview img { width: 100%; max-height: 220px; object-fit: cover; }
+
+    footer { background: #030710; border-top: 1px solid var(--line); padding: 54px 0 26px; }
+    .foot-grid { display: grid; grid-template-columns: 1.4fr 1fr 1fr; gap: 30px; margin-bottom: 30px; }
+    .foot-h { font-family: 'Orbitron', sans-serif; font-size: 0.88rem; color: var(--blue-2); margin-bottom: 12px; text-transform: uppercase; }
+    .foot-bottom {
+      padding-top: 20px; border-top: 1px solid var(--line);
+      display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 12px;
+      font-size: 0.84rem; color: var(--muted);
+    }
+
+    .dock-right { position: fixed; right: 18px; bottom: 18px; z-index: 950; display: flex; flex-direction: column; gap: 10px; }
+    .dock-btn {
+      width: 54px; height: 54px; border-radius: 50%; display: grid; place-items: center;
+      color: #fff; font-size: 1.45rem; box-shadow: 0 10px 24px rgba(0, 0, 0, 0.55);
+    }
+    .dock-wa { background: linear-gradient(135deg, #25d366, #128c7e); }
+    .dock-ig { background: linear-gradient(135deg, #f58529, #dd2a7b, #515bd4); font-size: 1.3rem; }
+
+    .studio-fab {
+      position: fixed; left: 18px; bottom: 18px; z-index: 940;
+      padding: 12px 16px; border-radius: 50px;
+      background: linear-gradient(135deg, #0ea5e9, #005eff); border: 1px solid var(--blue-2);
+      color: #fff; font-size: 0.8rem; font-weight: 700;
+      display: inline-flex; align-items: center; gap: 8px; cursor: pointer;
+      box-shadow: 0 10px 24px rgba(0, 140, 255, 0.45);
+    }
+
+    .modal-backdrop {
+      display: none; position: fixed; inset: 0; z-index: 1500;
+      background: rgba(2, 5, 11, 0.88); align-items: center; justify-content: center; padding: 18px;
+    }
+    .modal-backdrop.open { display: flex; }
+    .modal-box {
+      width: 100%; max-width: 540px; background: var(--surface);
+      border: 1px solid var(--line-blue); border-radius: 20px; padding: 24px;
+    }
+    .upload-row {
+      display: flex; align-items: center; justify-content: space-between; gap: 12px;
+      padding: 12px; border-radius: 12px; background: rgba(5,10,20,0.75); border: 1px solid var(--line); margin-bottom: 10px;
+    }
+    .upload-row label {
+      padding: 8px 14px; border-radius: 8px; background: var(--blue); color: #fff;
+      font-size: 0.78rem; font-weight: 700; cursor: pointer; white-space: nowrap;
+    }
+    .upload-row input { display: none; }
+    .saved-ok { color: #34d399; font-size: 0.75rem; font-weight: 700; display: none; }
+
+    @media (max-width: 1024px) {
+      .hero-grid, .about-grid, .ba-grid, .split-2, .contact-grid, .foot-grid { grid-template-columns: 1fr; }
+      .srv-card, .srv-card.featured { grid-column: span 6; }
+    }
+    @media (max-width: 768px) {
+      .nav-links, .nav-cta .btn-blue { display: none; }
+      .burger { display: grid; place-items: center; }
+      .bento-4 { grid-template-columns: 1fr; }
+      .srv-card, .srv-card.featured { grid-column: span 12; }
+    }
+  </style>
+</head>
+<body>
+
+  <header class="header">
+    <div class="container nav-bar">
+      <a href="#inicio" class="logo">
+        <div class="logo-avatar">
+          <img
+            src="https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&w=300&q=80"
+            data-slot="banner"
+            onerror="svgFallback(this, 'BC')"
+            alt="Brilho Car"
+          />
+        </div>
+        <div class="logo-txt">
+          <strong>BRILHO CAR</strong>
+          <span>Lava Jato &amp; Estética</span>
+        </div>
+      </a>
+
+      <ul class="nav-links">
+        <li><a href="#inicio">Início</a></li>
+        <li><a href="#quem-somos">Quem Somos &amp; Cardápio</a></li>
+        <li><a href="#servicos">Serviços</a></li>
+        <li><a href="#galeria">Antes &amp; Depois</a></li>
+        <li><a href="#horarios">Horários</a></li>
+        <li><a href="#contato">Contato</a></li>
+      </ul>
+
+      <div class="nav-cta">
+        <a href="https://www.instagram.com/estetica_brilho_car_gta?hvrq=MWhrZTRjdThxdW4y" target="_blank" rel="noopener" class="nav-icon" aria-label="Instagram">
+          <i class="fa-brands fa-instagram"></i>
+        </a>
+        <a href="https://wa.me/556692267939?text=Ol%C3%A1%20Brilho%20Car!%20Gostaria%20de%20solicitar%20um%20or%C3%A7amento." target="_blank" rel="noopener" class="btn btn-blue" style="padding:10px 18px; font-size:0.84rem;">
+          <i class="fa-brands fa-whatsapp"></i> Orçamento
+        </a>
+        <button class="burger" id="openDrawer" aria-label="Abrir menu"><i class="fa-solid fa-bars"></i></button>
+      </div>
+    </div>
+  </header>
+
+  <nav class="drawer" id="drawer">
+    <button class="drawer-x" id="closeDrawer" aria-label="Fechar menu"><i class="fa-solid fa-xmark"></i></button>
+    <a href="#inicio" class="d-link">Início</a>
+    <a href="#quem-somos" class="d-link">Quem Somos &amp; Cardápio</a>
+    <a href="#servicos" class="d-link">Serviços</a>
+    <a href="#galeria" class="d-link">Antes &amp; Depois</a>
+    <a href="#horarios" class="d-link">Horários</a>
+    <a href="#contato" class="d-link">Contato</a>
+    <a href="https://wa.me/556692267939?text=Ol%C3%A1%20Brilho%20Car!%20Quero%20agendar%20um%20servi%C3%A7o." target="_blank" rel="noopener" class="btn btn-wa" style="width:100%; max-width:300px;">
+      <i class="fa-brands fa-whatsapp"></i> Falar no WhatsApp
+    </a>
+    <a href="https://www.instagram.com/estetica_brilho_car_gta?hvrq=MWhrZTRjdThxdW4y" target="_blank" rel="noopener" class="btn btn-ig" style="width:100%; max-width:300px;">
+      <i class="fa-brands fa-instagram"></i> @estetica_brilho_car_gta
+    </a>
+  </nav>
+
+  <section class="hero" id="inicio">
+    <div class="hero-bg">
+      <img
+        src="https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&w=1600&q=80"
+        onerror="svgFallback(this, 'BRILHO CAR')"
+        alt="Carro esportivo com pintura brilhante"
+      />
+    </div>
+    <div class="hero-overlay"></div>
+
+    <div class="container hero-grid">
+      <div>
+        <div class="live-pill">
+          <span class="live-dot" id="heroDot"></span>
+          <span id="heroStatus">Guarantã do Norte - MT • Claudean Mathias</span>
+        </div>
+
+        <h1 class="hero-h1">
+          <span class="grad-text">SEU CARRO MERECE BRILHAR COMO NUNCA.</span>
+        </h1>
+        <p class="hero-sub">
+          Qualidade, cuidado e excelência em estética automotiva. Acabamento profissional, brilho espelhado e proteção completa para qualquer tipo de veículo.
+        </p>
+
+        <div class="hero-btns">
+          <a href="#servicos" class="btn btn-blue">
+            <i class="fa-solid fa-layer-group"></i> Conheça nossos serviços
+          </a>
+          <a href="https://wa.me/556692267939?text=Ol%C3%A1%20Brilho%20Car!%20Gostaria%20de%20solicitar%20um%20or%C3%A7amento." target="_blank" rel="noopener" class="btn btn-wa">
+            <i class="fa-brands fa-whatsapp"></i> Solicitar orçamento pelo WhatsApp
+          </a>
+        </div>
+      </div>
+
+      <div class="hero-banner-frame">
+        <div class="hero-banner-inner">
+          <img id="bannerHeroImg" data-slot="banner" style="display:none;" alt="Banner Oficial Brilho Car Lava Jato Automotiva" />
+          <div class="studio-emblem-fallback" id="bannerFallbackCard">
+            <div class="emblem-ring"><i class="fa-solid fa-car-side"></i></div>
+            <h2 class="font-orb grad-text" style="font-size:1.55rem;">BRILHO CAR</h2>
+            <p style="font-size:0.85rem; color:var(--blue-2); font-weight:700; letter-spacing:2px;">LAVA JATO AUTOMOTIVA</p>
+            <button type="button" class="btn btn-blue" style="padding:10px 18px; font-size:0.8rem; margin-top:6px;" onclick="openStudioModal()">
+              <i class="fa-solid fa-image"></i> Carregar Banner Oficial
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="marquee-wrap" aria-hidden="true">
+    <div class="marquee-track">
+      <span>Lavagem Completa <i class="fa-solid fa-diamond"></i></span>
+      <span>Polimento Espelhado <i class="fa-solid fa-diamond"></i></span>
+      <span>Restauração de Farol <i class="fa-solid fa-diamond"></i></span>
+      <span>Higienização Completa <i class="fa-solid fa-diamond"></i></span>
+      <span>Lavagem de Motor <i class="fa-solid fa-diamond"></i></span>
+      <span>Polimento Comercial <i class="fa-solid fa-diamond"></i></span>
+      <span>Guarantã do Norte - MT <i class="fa-solid fa-diamond"></i></span>
+      <span>Lavagem Completa <i class="fa-solid fa-diamond"></i></span>
+      <span>Polimento Espelhado <i class="fa-solid fa-diamond"></i></span>
+      <span>Restauração de Farol <i class="fa-solid fa-diamond"></i></span>
+      <span>Higienização Completa <i class="fa-solid fa-diamond"></i></span>
+      <span>Lavagem de Motor <i class="fa-solid fa-diamond"></i></span>
+      <span>Polimento Comercial <i class="fa-solid fa-diamond"></i></span>
+      <span>Guarantã do Norte - MT <i class="fa-solid fa-diamond"></i></span>
+    </div>
+  </div>
+
+  <section class="sec sec-dark" id="quem-somos">
+    <div class="container about-grid">
+      <div>
+        <div class="eyebrow">Quem Somos</div>
+        <h2 class="sec-title">Excelência e cuidado para <span class="grad-text">renovar seu carro</span></h2>
+        <p class="sec-sub" style="margin-bottom:14px;">
+          A <strong>Brilho Car – Lava Jato e Estética Automotiva</strong>, dirigida por <strong>Claudean Mathias</strong>, é especializada em cuidar, proteger e valorizar veículos de passeio, SUVs e caminhonetes em Guarantã do Norte - MT.
+        </p>
+
+        <div class="bento-4">
+          <div class="bento-item">
+            <i class="fa-solid fa-shield-halved"></i>
+            <h4>Qualidade nos Serviços</h4>
+            <p>Produtos específicos e seguros para pintura, plásticos e interior.</p>
+          </div>
+          <div class="bento-item">
+            <i class="fa-solid fa-crosshairs"></i>
+            <h4>Atenção aos Detalhes</h4>
+            <p>Cuidado criterioso em rodas, caixas de roda, emblemas e cantos difíceis.</p>
+          </div>
+          <div class="bento-item">
+            <i class="fa-solid fa-heart"></i>
+            <h4>Dedicação em Cada Veículo</h4>
+            <p>Cada automóvel recebe tratamento exclusivo do início à entrega.</p>
+          </div>
+          <div class="bento-item">
+            <i class="fa-solid fa-award"></i>
+            <h4>Satisfação e Profissionalismo</h4>
+            <p>Compromisso real com pontualidade e brilho que salta aos olhos.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="cardapio-showcase">
+        <img id="cardapioImg" data-slot="cardapio" style="display:none;" alt="Cardápio Oficial Brilho Car Lava Jato" />
+        <div class="cardapio-board" id="cardapioFallbackBoard">
+          <small style="color:var(--blue-2); font-weight:800; letter-spacing:1.5px; text-transform:uppercase;">Brilho Car Lava Jato</small>
+          <h3 class="font-orb" style="font-size:1.35rem; margin:6px 0;">NOSSOS SERVIÇOS</h3>
+          <ul class="cardapio-list">
+            <li><i class="fa-solid fa-circle-check"></i> Lavagem Completa</li>
+            <li><i class="fa-solid fa-circle-check"></i> Lavagem Simples</li>
+            <li><i class="fa-solid fa-circle-check"></i> Lavagem de Motor</li>
+            <li><i class="fa-solid fa-circle-check"></i> Polimento Espelhado</li>
+            <li><i class="fa-solid fa-circle-check"></i> Polimento Comercial</li>
+            <li><i class="fa-solid fa-circle-check"></i> Higienização Completa</li>
+            <li><i class="fa-solid fa-circle-check"></i> Restauração de Farol</li>
+          </ul>
+          <button type="button" class="btn btn-blue" style="width:100%; padding:11px; font-size:0.82rem;" onclick="openStudioModal()">
+            <i class="fa-solid fa-image"></i> Carregar Imagem do Cardápio
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="servicos">
+    <div class="container">
+      <div>
+        <div class="eyebrow">Nossos Serviços</div>
+        <h2 class="sec-title">Soluções completas em <span class="grad-text">Estética Automotiva</span></h2>
+        <p class="sec-sub">Todos os serviços da Brilho Car com orçamento rápido pelo WhatsApp.</p>
+      </div>
+
+      <div class="services-grid">
+        <article class="srv-card featured">
+          <div class="srv-media">
+            <span class="srv-num">04</span>
+            <span class="srv-ribbon"><i class="fa-solid fa-crown"></i> Destaque Especial</span>
+            <img src="https://images.unsplash.com/photo-1632823469901-5d2cfff5ba50?auto=format&fit=crop&w=1000&q=80" onerror="svgFallback(this, 'Polimento Espelhado')" alt="Polimento Espelhado" />
+          </div>
+          <div class="srv-body">
+            <h3>Polimento Espelhado</h3>
+            <p>Nivelamento e refino técnico do verniz para remover micro-riscos, marcas de lavagem e oxidação, devolvendo reflexo profundo e brilho efeito espelho.</p>
+            <a href="https://wa.me/556692267939?text=Ol%C3%A1%20Brilho%20Car!%20Gostaria%20de%20or%C3%A7amento%20para%20Polimento%20Espelhado." target="_blank" rel="noopener" class="srv-link">
+              Agendar Polimento Espelhado <i class="fa-solid fa-arrow-right"></i>
+            </a>
+          </div>
+        </article>
+
+        <article class="srv-card featured">
+          <div class="srv-media">
+            <span class="srv-num">07</span>
+            <span class="srv-ribbon"><i class="fa-solid fa-crown"></i> Destaque Especial</span>
+            <img src="https://images.unsplash.com/photo-1563720223185-11003d5169ad?auto=format&fit=crop&w=1000&q=80" onerror="svgFallback(this, 'Restauração de Farol')" alt="Restauração de Farol" />
+          </div>
+          <div class="srv-body">
+            <h3>Restauração de Farol</h3>
+            <p>Remoção do amarelado, aspecto fosco e queimado das lentes, recuperando a transparência cristalina e aumentando a segurança noturna.</p>
+            <a href="https://wa.me/556692267939?text=Ol%C3%A1%20Brilho%20Car!%20Gostaria%20de%20or%C3%A7amento%20para%20Restaura%C3%A7%C3%A3o%20de%20Farol." target="_blank" rel="noopener" class="srv-link">
+              Agendar Restauração de Farol <i class="fa-solid fa-arrow-right"></i>
+            </a>
+          </div>
+        </article>
+
+        <article class="srv-card">
+          <div class="srv-media">
+            <span class="srv-num">01</span>
+            <img src="https://images.unsplash.com/photo-1607860108855-64acf2078ed9?auto=format&fit=crop&w=900&q=80" onerror="svgFallback(this, 'Lavagem Completa')" alt="Lavagem Completa" />
+          </div>
+          <div class="srv-body">
+            <h3>Lavagem Completa</h3>
+            <p>Limpeza externa e interna completa: carroceria, rodas, caixas de roda, aspiração detalhada, painel e acabamento nos pneus.</p>
+            <a href="https://wa.me/556692267939?text=Ol%C3%A1%20Brilho%20Car!%20Quero%20or%C3%A7amento%20para%20Lavagem%20Completa." target="_blank" rel="noopener" class="srv-link">
+              Solicitar orçamento <i class="fa-solid fa-arrow-right"></i>
+            </a>
+          </div>
+        </article>
+
+        <article class="srv-card">
+          <div class="srv-media">
+            <span class="srv-num">02</span>
+            <img src="https://images.unsplash.com/photo-1619642751034-765dfdf7c58e?auto=format&fit=crop&w=900&q=80" onerror="svgFallback(this, 'Lavagem Simples')" alt="Lavagem Simples" />
+          </div>
+          <div class="srv-body">
+            <h3>Lavagem Simples</h3>
+            <p>Limpeza prática e segura para retirar poeira e sujeiras do dia a dia, mantendo o veículo limpo e protegido.</p>
+            <a href="https://wa.me/556692267939?text=Ol%C3%A1%20Brilho%20Car!%20Quero%20or%C3%A7amento%20para%20Lavagem%20Simples." target="_blank" rel="noopener" class="srv-link">
+              Solicitar orçamento <i class="fa-solid fa-arrow-right"></i>
+            </a>
+          </div>
+        </article>
+
+        <article class="srv-card">
+          <div class="srv-media">
+            <span class="srv-num">03</span>
+            <img src="https://images.unsplash.com/photo-1615906655593-ad0386982a0f?auto=format&fit=crop&w=900&q=80" onerror="svgFallback(this, 'Lavagem de Motor')" alt="Lavagem de Motor" />
+          </div>
+          <div class="srv-body">
+            <h3>Lavagem de Motor</h3>
+            <p>Desengraxe técnico controlado do cofre do motor com proteção das áreas sensíveis e acabamento nos plásticos.</p>
+            <a href="https://wa.me/556692267939?text=Ol%C3%A1%20Brilho%20Car!%20Quero%20or%C3%A7amento%20para%20Lavagem%20de%20Motor." target="_blank" rel="noopener" class="srv-link">
+              Solicitar orçamento <i class="fa-solid fa-arrow-right"></i>
+            </a>
+          </div>
+        </article>
+
+        <article class="srv-card">
+          <div class="srv-media">
+            <span class="srv-num">05</span>
+            <img src="https://images.unsplash.com/photo-1552933529-e359b2477262?auto=format&fit=crop&w=900&q=80" onerror="svgFallback(this, 'Polimento Comercial')" alt="Polimento Comercial" />
+          </div>
+          <div class="srv-body">
+            <h3>Polimento Comercial</h3>
+            <p>Revitalização ágil do brilho da lataria com excelente custo-benefício para renovar o visual do carro ou valorizá-lo na venda.</p>
+            <a href="https://wa.me/556692267939?text=Ol%C3%A1%20Brilho%20Car!%20Quero%20or%C3%A7amento%20para%20Polimento%20Comercial." target="_blank" rel="noopener" class="srv-link">
+              Solicitar orçamento <i class="fa-solid fa-arrow-right"></i>
+            </a>
+          </div>
+        </article>
+
+        <article class="srv-card" style="grid-column: span 12;">
+          <div class="srv-media" style="height:220px;">
+            <span class="srv-num">06</span>
+            <img src="https://images.unsplash.com/photo-1605515298946-d062f2e9da53?auto=format&fit=crop&w=1200&q=80" onerror="svgFallback(this, 'Higienização Completa')" alt="Higienização Completa" />
+          </div>
+          <div class="srv-body">
+            <h3>Higienização Completa</h3>
+            <p>Limpeza profunda de bancos em tecido ou couro, teto, carpetes, painéis, portas e cintos, eliminando manchas, ácaros e odores para um interior renovado.</p>
+            <a href="https://wa.me/556692267939?text=Ol%C3%A1%20Brilho%20Car!%20Quero%20or%C3%A7amento%20para%20Higieniza%C3%A7%C3%A3o%20Completa." target="_blank" rel="noopener" class="srv-link">
+              Solicitar orçamento de Higienização <i class="fa-solid fa-arrow-right"></i>
+            </a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec sec-dark" id="galeria">
+    <div class="container">
+      <div>
+        <div class="eyebrow">Galeria Real — Antes &amp; Depois</div>
+        <h2 class="sec-title">Resultados reais da <span class="grad-text">Brilho Car</span></h2>
+        <p class="sec-sub">Trabalhos reais realizados por Claudean Mathias em Guarantã do Norte - MT.</p>
+      </div>
+
+      <div class="ba-toolbar">
+        <div class="pill-tabs">
+          <button class="tab active" data-filter="all">Todos os Trabalhos</button>
+          <button class="tab" data-filter="hilux">Toyota Hilux Preta</button>
+          <button class="tab" data-filter="corolla">Toyota Corolla Prata</button>
+        </div>
+        <div class="pill-tabs">
+          <button class="tab active" id="modeSlider"><i class="fa-solid fa-sliders"></i> Comparador Hilux</button>
+          <button class="tab" id="modeOriginal"><i class="fa-solid fa-image"></i> Foto Original</button>
+        </div>
+      </div>
+
+      <div class="ba-grid">
+        <div class="ba-shell" data-work="hilux">
+          <div class="ba-stage" id="baStage" style="display:none;">
+            <div class="ba-layer ba-after">
+              <img data-slot="hilux" alt="Toyota Hilux preta limpa depois da lavagem" />
+            </div>
+            <div class="ba-layer ba-before" id="baBefore">
+              <img data-slot="hilux" alt="Toyota Hilux preta com barro antes da lavagem" />
+            </div>
+            <span class="ba-tag l">Antes</span>
+            <span class="ba-tag r">Depois</span>
+            <div class="ba-knob" id="baKnob"><i class="fa-solid fa-arrows-left-right"></i></div>
+          </div>
+
+          <div class="ba-original" id="baOriginal">
+            <img data-slot="hilux" alt="Antes e Depois Toyota Hilux Preta" />
+          </div>
+
+          <div class="ba-empty-studio" id="emptyHilux" style="display:flex;">
+            <i class="fa-solid fa-truck-pickup" style="font-size:2.2rem; color:var(--blue-2);"></i>
+            <h4 class="font-orb">Resultado Real — Toyota Hilux Preta</h4>
+            <p style="font-size:0.86rem; color:var(--muted);">Clique abaixo para selecionar a foto da Hilux do seu aparelho (ou salve em <code>img/resultado-hilux.jpg</code>):</p>
+            <button type="button" class="btn btn-blue" style="padding:10px 18px; font-size:0.82rem;" onclick="openStudioModal()">
+              <i class="fa-solid fa-image"></i> Selecionar Foto da Hilux
+            </button>
+          </div>
+
+          <div class="ba-footer">
+            <div>
+              <strong>Toyota Hilux Preta — Antes &amp; Depois</strong>
+              <p style="font-size:0.84rem; color:var(--muted);">Remoção total de barro pesado e devolução do brilho profundo.</p>
+            </div>
+            <a href="https://wa.me/556692267939?text=Ol%C3%A1%20Brilho%20Car!%20Vi%20o%20resultado%20da%20Hilux%20e%20quero%20agendar." target="_blank" rel="noopener" class="btn btn-blue" style="padding:10px 18px; font-size:0.82rem;">Agendar</a>
+          </div>
+        </div>
+
+        <div class="ba-shell" data-work="corolla">
+          <div class="corolla-box" id="corollaBox" style="display:none;">
+            <img data-slot="corolla" alt="Toyota Corolla Prata Antes e Depois" />
+          </div>
+
+          <div class="ba-empty-studio" id="emptyCorolla" style="display:flex;">
+            <i class="fa-solid fa-car" style="font-size:2.2rem; color:var(--blue-2);"></i>
+            <h4 class="font-orb">Resultado Real — Toyota Corolla Prata</h4>
+            <p style="font-size:0.86rem; color:var(--muted);">Clique abaixo para selecionar a foto do Corolla (ou salve em <code>img/resultado-corolla.jpg</code>):</p>
+            <button type="button" class="btn btn-blue" style="padding:10px 18px; font-size:0.82rem;" onclick="openStudioModal()">
+              <i class="fa-solid fa-image"></i> Selecionar Foto do Corolla
+            </button>
+          </div>
+
+          <div class="ba-footer">
+            <div>
+              <strong>Toyota Corolla Prata — Lavagem Simples</strong>
+              <p style="font-size:0.84rem; color:var(--muted);">Antes e depois real com limpeza completa da lataria e rodas.</p>
+            </div>
+            <a href="https://wa.me/556692267939?text=Ol%C3%A1%20Brilho%20Car!%20Quero%20agendar%20uma%20Lavagem%20Simples." target="_blank" rel="noopener" class="btn btn-blue" style="padding:10px 18px; font-size:0.82rem;">Agendar</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="horarios">
+    <div class="container">
+      <div>
+        <div class="eyebrow">Atendimento &amp; Localização</div>
+        <h2 class="sec-title">Horários e <span class="grad-text">Localização</span></h2>
+        <p class="sec-sub">Indicador automático de funcionamento em Guarantã do Norte - MT.</p>
+      </div>
+
+      <div class="split-2">
+        <div class="glass-panel">
+          <div class="status-chip open" id="statusChip">
+            <span class="live-dot" id="statusDot"></span>
+            <span id="statusText">Verificando atendimento...</span>
+          </div>
+
+          <h3 class="font-orb" style="font-size:1.12rem; margin-bottom:14px;">Horário de Funcionamento</h3>
+          <ul class="hours-table" id="hoursTable">
+            <li data-day="1"><span>Segunda-feira</span><span>07:00 às 17:00</span></li>
+            <li data-day="2"><span>Terça-feira</span><span>07:00 às 17:00</span></li>
+            <li data-day="3"><span>Quarta-feira</span><span>07:00 às 17:00</span></li>
+            <li data-day="4"><span>Quinta-feira</span><span>07:00 às 17:00</span></li>
+            <li data-day="5"><span>Sexta-feira</span><span>07:00 às 17:00</span></li>
+            <li data-day="6"><span>Sábado</span><span>07:00 às 17:00</span></li>
+            <li data-day="0" class="off"><span>Domingo</span><span>FECHADO</span></li>
+          </ul>
+        </div>
+
+        <div class="glass-panel" id="localizacao">
+          <h3 class="font-orb" style="font-size:1.12rem; margin-bottom:6px;">Localização — Guarantã do Norte - MT</h3>
+          <p style="font-size:0.86rem; color:var(--muted);">Clique em um dos endereços abaixo para ver no mapa:</p>
+
+          <div class="addr-switch">
+            <button type="button" class="addr-opt active" onclick="setMap('av', this)">
+              <small>Endereço no Perfil Comercial</small>
+              <strong>Av. Guarantã – Centro, Guarantã do Norte - MT, 78520-000</strong>
+            </button>
+            <button type="button" class="addr-opt" onclick="setMap('rua', this)">
+              <small>Endereço no Cardápio / Anúncio</small>
+              <strong>Rua Duque de Caxias, próximo à Feira Coberta – Guarantã do Norte - MT</strong>
+            </button>
+          </div>
+
+          <div class="confirm-box">
+            <i class="fa-solid fa-triangle-exclamation"></i> <strong>Aviso de conferência:</strong> Os dois endereços constam nos materiais enviados pela empresa. Confirme qual é o definitivo antes da publicação final.
+          </div>
+
+          <iframe
+            id="gmap"
+            class="map-box"
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+            src="https://www.google.com/maps?q=Avenida%20Guarant%C3%A3,%20Centro,%20Guarant%C3%A3%20do%20Norte%20-%20MT,%2078520-000&output=embed"
+            title="Mapa Brilho Car Guarantã do Norte">
+          </iframe>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec sec-dark" id="contato">
+    <div class="container">
+      <div>
+        <div class="eyebrow">Contato Direto</div>
+        <h2 class="sec-title">WhatsApp &amp; <span class="grad-text">Instagram</span></h2>
+        <p class="sec-sub">Claudean Mathias – Estética Automotiva Brilho Car • Telefone e WhatsApp: <strong>+55 66 9226-7939</strong>.</p>
+      </div>
+
+      <div class="contact-grid">
+        <div class="glass-panel">
+          <h3 class="font-orb" style="font-size:1.12rem; margin-bottom:16px;">Solicitar Orçamento pelo WhatsApp</h3>
+          <form onsubmit="submitQuote(event)">
+            <div class="field">
+              <label for="cNome">Seu Nome</label>
+              <input id="cNome" type="text" class="input" placeholder="Ex: Carlos Eduardo" required />
+            </div>
+            <div class="field">
+              <label for="cCarro">Veículo (Modelo e Cor)</label>
+              <input id="cCarro" type="text" class="input" placeholder="Ex: Toyota Hilux Preta" required />
+            </div>
+            <div class="field">
+              <label for="cServ">Serviço Desejado</label>
+              <select id="cServ" class="input">
+                <option>Lavagem Completa</option>
+                <option>Lavagem Simples</option>
+                <option>Lavagem de Motor</option>
+                <option>Polimento Espelhado</option>
+                <option>Polimento Comercial</option>
+                <option>Higienização Completa</option>
+                <option>Restauração de Farol</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="cObs">Observações (opcional)</label>
+              <input id="cObs" type="text" class="input" placeholder="Ex: Gostaria de agendar para amanhã às 08h" />
+            </div>
+            <button type="submit" class="btn btn-wa" style="width:100%;">
+              <i class="fa-brands fa-whatsapp"></i> Enviar Orçamento Agora
+            </button>
+          </form>
+        </div>
+
+        <div class="glass-panel ig-card">
+          <div>
+            <div class="ig-user">
+              <div class="ig-ring">
+                <img
+                  src="https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&w=300&q=80"
+                  data-slot="banner"
+                  onerror="svgFallback(this, 'BC')"
+                  alt="Foto de perfil Brilho Car"
+                />
+              </div>
+              <div>
+                <strong style="display:block; font-size:1.1rem;">@estetica_brilho_car_gta</strong>
+                <span style="font-size:0.84rem; color:var(--muted);">Aprox. 733 seguidores • Guarantã do Norte - MT</span>
+              </div>
+            </div>
+
+            <div class="ig-banner-preview">
+              <img
+                src="https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&w=900&q=80"
+                data-slot="banner"
+                onerror="svgFallback(this, 'BRILHO CAR')"
+                alt="Brilho Car Lava Jato Automotiva"
+              />
+            </div>
+
+            <p style="font-size:0.9rem; color:var(--muted); margin-bottom:20px;">
+              Visite o perfil oficial da <strong>Brilho Car Estética Automotiva</strong> no Instagram para falar com nossa equipe e conferir nossas publicações.
+            </p>
+          </div>
+
+          <a href="https://www.instagram.com/estetica_brilho_car_gta?hvrq=MWhrZTRjdThxdW4y" target="_blank" rel="noopener" class="btn btn-ig" style="width:100%;">
+            <i class="fa-brands fa-instagram"></i> Acessar @estetica_brilho_car_gta
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container">
+      <div class="foot-grid">
+        <div>
+          <h3 class="font-orb" style="font-size:1.12rem; margin-bottom:10px;">BRILHO CAR – LAVA JATO E ESTÉTICA AUTOMOTIVA</h3>
+          <p style="color:var(--muted); font-size:0.9rem; margin-bottom:6px;">Proprietário: <strong style="color:#fff;">Claudean Mathias</strong></p>
+          <p style="color:var(--muted); font-size:0.86rem;">Guarantã do Norte - MT • CEP 78520-000</p>
+        </div>
+        <div>
+          <div class="foot-h">Contato &amp; Redes</div>
+          <p style="font-size:0.9rem; margin-bottom:9px;">
+            <a href="https://wa.me/556692267939" target="_blank" rel="noopener"><i class="fa-brands fa-whatsapp" style="color:var(--wa)"></i> +55 66 9226-7939</a>
+          </p>
+          <p style="font-size:0.9rem;">
+            <a href="https://www.instagram.com/estetica_brilho_car_gta?hvrq=MWhrZTRjdThxdW4y" target="_blank" rel="noopener"><i class="fa-brands fa-instagram" style="color:#f472b6"></i> @estetica_brilho_car_gta</a>
+          </p>
+        </div>
+        <div>
+          <div class="foot-h">Horário de Funcionamento</div>
+          <p style="font-size:0.88rem; color:var(--muted);">Segunda a Sábado: <strong style="color:#fff;">07:00 às 17:00</strong></p>
+          <p style="font-size:0.88rem; color:#f87171;">Domingo: <strong>FECHADO</strong></p>
+        </div>
+      </div>
+
+      <div class="foot-bottom">
+        <strong class="font-orb" style="color:#fff; letter-spacing:0.8px;">"BRILHO, CUIDADO E QUALIDADE EM CADA DETALHE."</strong>
+        <span>&copy; <span id="yr"></span> Brilho Car Estética Automotiva.</span>
+      </div>
+    </div>
+  </footer>
+
+  <div class="dock-right">
+    <a href="https://www.instagram.com/estetica_brilho_car_gta?hvrq=MWhrZTRjdThxdW4y" target="_blank" rel="noopener" class="dock-btn dock-ig" aria-label="Instagram">
+      <i class="fa-brands fa-instagram"></i>
+    </a>
+    <a href="https://wa.me/556692267939?text=Ol%C3%A1%20Brilho%20Car!%20Gostaria%20de%20solicitar%20um%20or%C3%A7amento." target="_blank" rel="noopener" class="dock-btn dock-wa" aria-label="WhatsApp">
+      <i class="fa-brands fa-whatsapp"></i>
+    </a>
+  </div>
+
+  <button type="button" class="studio-fab" onclick="openStudioModal()">
+    <i class="fa-solid fa-images"></i> <span>Conectar Fotos</span>
+  </button>
+
+  <div class="modal-backdrop" id="studioModal">
+    <div class="modal-box">
+      <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:14px;">
+        <h3 class="font-orb" style="font-size:1.05rem;">Conectar Suas 4 Fotos Reais</h3>
+        <button type="button" onclick="closeStudioModal()" style="background:none; border:none; color:#fff; font-size:1.2rem; cursor:pointer;"><i class="fa-solid fa-xmark"></i></button>
+      </div>
+      <p style="font-size:0.84rem; color:var(--muted); margin-bottom:16px;">
+        Toque em <strong>Selecionar</strong> para escolher suas fotos da galeria do celular ou computador:
+      </p>
+
+      <div class="upload-row">
+        <div>
+          <strong>1. Banner Oficial (Capa/Perfil)</strong>
+          <div class="saved-ok" id="ok-banner"><i class="fa-solid fa-check"></i> Carregada!</div>
+        </div>
+        <label>Selecionar <input type="file" accept="image/*" onchange="injectPhoto(this, 'banner')" /></label>
+      </div>
+      <div class="upload-row">
+        <div>
+          <strong>2. Cardápio de Serviços</strong>
+          <div class="saved-ok" id="ok-cardapio"><i class="fa-solid fa-check"></i> Carregada!</div>
+        </div>
+        <label>Selecionar <input type="file" accept="image/*" onchange="injectPhoto(this, 'cardapio')" /></label>
+      </div>
+      <div class="upload-row">
+        <div>
+          <strong>3. Antes &amp; Depois — Hilux Preta</strong>
+          <div class="saved-ok" id="ok-hilux"><i class="fa-solid fa-check"></i> Carregada!</div>
+        </div>
+        <label>Selecionar <input type="file" accept="image/*" onchange="injectPhoto(this, 'hilux')" /></label>
+      </div>
+      <div class="upload-row">
+        <div>
+          <strong>4. Antes &amp; Depois — Corolla Prata</strong>
+          <div class="saved-ok" id="ok-corolla"><i class="fa-solid fa-check"></i> Carregada!</div>
+        </div>
+        <label>Selecionar <input type="file" accept="image/*" onchange="injectPhoto(this, 'corolla')" /></label>
+      </div>
+
+      <button type="button" class="btn btn-blue" style="width:100%; margin-top:10px;" onclick="closeStudioModal()">Concluir</button>
+    </div>
+  </div>
+
+  <script>
+    document.getElementById('yr').textContent = new Date().getFullYear();
+
+    function safeGet(k) {
+      try { return localStorage.getItem(k); } catch (e) { return null; }
+    }
+    function safeSet(k, v) {
+      try { localStorage.setItem(k, v); } catch (e) {}
+    }
+
+    function svgFallback(img, title) {
+      img.onerror = null;
+      const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="800" height="450" viewBox="0 0 800 450">
+        <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#0b2247"/><stop offset="100%" stop-color="#040b18"/></linearGradient></defs>
+        <rect width="800" height="450" fill="url(#g)"/>
+        <circle cx="400" cy="200" r="110" fill="#008cff" opacity="0.18"/>
+        <text x="400" y="220" text-anchor="middle" fill="#38bdf8" font-family="sans-serif" font-weight="bold" font-size="34">${title}</text>
+        <text x="400" y="260" text-anchor="middle" fill="#cbd5e1" font-family="sans-serif" font-size="18">BRILHO CAR ESTÉTICA AUTOMOTIVA</text>
+      </svg>`;
+      img.src = 'data:image/svg+xml;charset=UTF-8,' + encodeURIComponent(svg);
+    }
+
+    const drawer = document.getElementById('drawer');
+    document.getElementById('openDrawer').addEventListener('click', () => drawer.classList.add('open'));
+    document.getElementById('closeDrawer').addEventListener('click', () => drawer.classList.remove('open'));
+    drawer.querySelectorAll('a').forEach(a => a.addEventListener('click', () => drawer.classList.remove('open')));
+
+    let hasHilux = false;
+
+    function applySlotPhoto(slot, url) {
+      document.querySelectorAll('img[data-slot="' + slot + '"]').forEach(img => {
+        img.onerror = null;
+        img.src = url;
+        img.style.display = 'block';
+      });
+      const ok = document.getElementById('ok-' + slot);
+      if (ok) ok.style.display = 'block';
+
+      if (slot === 'banner') {
+        const fb = document.getElementById('bannerFallbackCard');
+        if (fb) fb.style.display = 'none';
+      }
+      if (slot === 'cardapio') {
+        const cb = document.getElementById('cardapioFallbackBoard');
+        if (cb) cb.style.display = 'none';
+      }
+      if (slot === 'hilux') {
+        hasHilux = true;
+        document.getElementById('emptyHilux').style.display = 'none';
+        document.getElementById('baStage').style.display = 'block';
+        document.getElementById('baOriginal').style.display = 'none';
+      }
+      if (slot === 'corolla') {
+        document.getElementById('emptyCorolla').style.display = 'none';
+        document.getElementById('corollaBox').style.display = 'flex';
+      }
+    }
+
+    function tryLoadFolder(slot, base) {
+      if (safeGet('bc_img_' + slot)) return;
+      const exts = ['.jpg', '.png', '.jpeg', '.webp'];
+      let i = 0;
+      function next() {
+        if (i >= exts.length) return;
+        const probe = new Image();
+        const url = base + exts[i++];
+        probe.onload = () => applySlotPhoto(slot, url);
+        probe.onerror = next;
+        probe.src = url;
+      }
+      next();
+    }
+
+    [
+      ['banner', 'img/banner'],
+      ['cardapio', 'img/cardapio'],
+      ['hilux', 'img/resultado-hilux'],
+      ['corolla', 'img/resultado-corolla']
+    ].forEach(([slot, base]) => {
+      const saved = safeGet('bc_img_' + slot);
+      if (saved) applySlotPhoto(slot, saved);
+      else tryLoadFolder(slot, base);
+    });
+
+    const studioModal = document.getElementById('studioModal');
+    function openStudioModal() { studioModal.classList.add('open'); }
+    function closeStudioModal() { studioModal.classList.remove('open'); }
+
+    function injectPhoto(input, slot) {
+      const file = input.files && input.files[0];
+      if (!file) return;
+      const reader = new FileReader();
+      reader.onload = (e) => {
+        applySlotPhoto(slot, e.target.result);
+        safeSet('bc_img_' + slot, e.target.result);
+      };
+      reader.readAsDataURL(file);
+    }
+
+    const baStage = document.getElementById('baStage');
+    const baBefore = document.getElementById('baBefore');
+    const baKnob = document.getElementById('baKnob');
+    let dragging = false;
+
+    function moveSlider(x) {
+      const r = baStage.getBoundingClientRect();
+      let p = ((x - r.left) / r.width) * 100;
+      p = Math.max(4, Math.min(96, p));
+      baBefore.style.width = p + '%';
+      baKnob.style.left = p + '%';
+    }
+    baStage.addEventListener('pointerdown', e => { dragging = true; baStage.setPointerCapture(e.pointerId); moveSlider(e.clientX); });
+    baStage.addEventListener('pointermove', e => { if (dragging) moveSlider(e.clientX); });
+    baStage.addEventListener('pointerup', () => dragging = false);
+    baStage.addEventListener('pointercancel', () => dragging = false);
+
+    const modeSlider = document.getElementById('modeSlider');
+    const modeOriginal = document.getElementById('modeOriginal');
+    const baOriginal = document.getElementById('baOriginal');
+
+    modeSlider.addEventListener('click', () => {
+      if (!hasHilux) return;
+      modeSlider.classList.add('active'); modeOriginal.classList.remove('active');
+      baStage.style.display = 'block'; baOriginal.style.display = 'none';
+    });
+    modeOriginal.addEventListener('click', () => {
+      if (!hasHilux) return;
+      modeOriginal.classList.add('active'); modeSlider.classList.remove('active');
+      baStage.style.display = 'none'; baOriginal.style.display = 'block';
+    });
+
+    document.querySelectorAll('.tab[data-filter]').forEach(btn => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('.tab[data-filter]').forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+        const f = btn.dataset.filter;
+        document.querySelectorAll('[data-work]').forEach(card => {
+          card.style.display = (f === 'all' || card.dataset.work === f) ? 'flex' : 'none';
+        });
+      });
+    });
+
+    function updateStatus() {
+      try {
+        const now = new Date(new Date().toLocaleString('en-US', { timeZone: 'America/Cuiaba' }));
+        const day = now.getDay();
+        const mins = now.getHours() * 60 + now.getMinutes();
+
+        document.querySelectorAll('#hoursTable li').forEach(li => {
+          li.classList.toggle('today', Number(li.dataset.day) === day);
+        });
+
+        const open = day >= 1 && day <= 6 && mins >= 420 && mins < 1020;
+        const chip = document.getElementById('statusChip');
+        const txt = document.getElementById('statusText');
+        const heroDot = document.getElementById('heroDot');
+        const heroStatus = document.getElementById('heroStatus');
+
+        if (open) {
+          chip.className = 'status-chip open';
+          txt.textContent = 'ABERTO AGORA • Atendimento hoje até 17:00';
+          heroDot.className = 'live-dot';
+          heroStatus.textContent = 'ABERTO AGORA • Guarantã do Norte - MT';
+        } else {
+          chip.className = 'status-chip closed';
+          txt.textContent = day === 0 ? 'FECHADO HOJE • Abrimos Segunda às 07:00' : 'FECHADO NO MOMENTO • 07:00 às 17:00';
+          heroDot.className = 'live-dot off';
+          heroStatus.textContent = 'Guarantã do Norte - MT • Seg a Sáb 07h–17h';
+        }
+      } catch (e) {}
+    }
+    updateStatus();
+    setInterval(updateStatus, 60000);
+
+    function setMap(type, btn) {
+      document.querySelectorAll('.addr-opt').forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+      const q = type === 'av'
+        ? 'Avenida Guarantã, Centro, Guarantã do Norte - MT, 78520-000'
+        : 'Rua Duque de Caxias, Guarantã do Norte - MT';
+      document.getElementById('gmap').src = 'https://www.google.com/maps?q=' + encodeURIComponent(q) + '&output=embed';
+    }
+
+    function submitQuote(e) {
+      e.preventDefault();
+      const nome = document.getElementById('cNome').value.trim();
+      const carro = document.getElementById('cCarro').value.trim();
+      const serv = document.getElementById('cServ').value;
+      const obs = document.getElementById('cObs').value.trim();
+
+      let txt = `Olá *Brilho Car*! Meu nome é *${nome}*.\nVeículo: *${carro}*\nServiço: *${serv}*`;
+      if (obs) txt += `\nObservações: ${obs}`;
+      window.open('https://wa.me/556692267939?text=' + encodeURIComponent(txt), '_blank', 'noopener');
+    }
+  </script>
+</body>
+</html>
